@@ -1,0 +1,182 @@
+[
+  {
+    "id": "ok",
+    "name": "OK",
+    "imageName": "signal_ok",
+    "category": "status",
+    "howTo": "Make a ring with your thumb and index finger. Keep the other three fingers pointing up.",
+    "whenToUse": "Ask your buddy \"Are you OK?\" or answer that you are. Underwater, OK means OK. Thumbs up means go up.",
+    "cameraReady": true
+  },
+  {
+    "id": "ok-surface",
+    "name": "OK at the surface",
+    "imageName": "signal_ok_at_the_surface",
+    "category": "status",
+    "howTo": "Rest one hand flat on top of your head.",
+    "whenToUse": "After you surface, tell your buddy or the boat crew nearby that you're fine.",
+    "cameraReady": false
+  },
+  {
+    "id": "problem",
+    "name": "Problem",
+    "imageName": "signal_problem",
+    "category": "status",
+    "howTo": "Hold your hand flat and extended, then rock it from side to side.",
+    "whenToUse": "Something is wrong, but it isn't an emergency. Then point to where the problem is.",
+    "cameraReady": false
+  },
+  {
+    "id": "ear-trouble",
+    "name": "Ear trouble",
+    "imageName": "signal_ear_trouble",
+    "category": "status",
+    "howTo": "Make the Problem signal, then point at your ear.",
+    "whenToUse": "You can't equalize. Your buddy should stop with you, and you may need to rise a little.",
+    "cameraReady": false
+  },
+  {
+    "id": "cold",
+    "name": "Cold",
+    "imageName": "signal_cold",
+    "category": "status",
+    "howTo": "Cross your arms and rub your upper arms.",
+    "whenToUse": "You're getting cold. Your buddy will likely want to end the dive soon.",
+    "cameraReady": false
+  },
+  {
+    "id": "not-well",
+    "name": "I don't feel well",
+    "imageName": "signal_i_dont_feel_well",
+    "category": "status",
+    "howTo": "Point your fingers at yourself and trace a large oval over your head and torso.",
+    "whenToUse": "You feel sick, dizzy or off, and your buddy needs to know.",
+    "cameraReady": false
+  },
+  {
+    "id": "calm-down",
+    "name": "Calm down / breathe",
+    "imageName": "signal_calm_down",
+    "category": "status",
+    "howTo": "Hold one flat hand palm down in front of your chest and move it slowly up and down.",
+    "whenToUse": "Your buddy looks anxious or is breathing fast. Help them slow down.",
+    "cameraReady": false
+  },
+  {
+    "id": "go-up",
+    "name": "Go up",
+    "imageName": "signal_go_up",
+    "category": "movement",
+    "howTo": "Make a fist with your thumb pointing up.",
+    "whenToUse": "Start the ascent or end the dive. Your buddy should answer with OK.",
+    "cameraReady": false
+  },
+  {
+    "id": "go-down",
+    "name": "Go down",
+    "imageName": "signal_go_down",
+    "category": "movement",
+    "howTo": "Make a fist with your thumb pointing down.",
+    "whenToUse": "Start the descent, usually at the beginning of the dive.",
+    "cameraReady": false
+  },
+  {
+    "id": "stop-hold",
+    "name": "Stop / hold",
+    "imageName": "signal_stop",
+    "category": "movement",
+    "howTo": "Hold up a flat hand with your palm facing out.",
+    "whenToUse": "Stop where you are, whether to wait for someone, avoid a hazard or look at something.",
+    "cameraReady": false
+  },
+  {
+    "id": "level-off",
+    "name": "Level off",
+    "imageName": "signal_level_off",
+    "category": "movement",
+    "howTo": "Hold a flat hand palm down and move it slowly side to side.",
+    "whenToUse": "Stay at this depth.",
+    "cameraReady": false
+  },
+  {
+    "id": "watch-me",
+    "name": "Watch me",
+    "imageName": "signal_watch_me",
+    "category": "movement",
+    "howTo": "Point two fingers at your eyes, then point to yourself.",
+    "whenToUse": "Get your buddy's attention before you show them something.",
+    "cameraReady": false
+  },
+  {
+    "id": "low-on-air",
+    "name": "Low on air",
+    "imageName": "signal_low_on_air",
+    "category": "air",
+    "howTo": "Make a fist and hold it against your chest.",
+    "whenToUse": "Tell your buddy your air is getting low, so you can head up together.",
+    "cameraReady": false
+  },
+  {
+    "id": "out-of-air",
+    "name": "Out of air",
+    "imageName": "signal_out_of_air",
+    "category": "air",
+    "howTo": "Slice a flat hand across your throat.",
+    "whenToUse": "Emergency. You need your buddy's alternate air source right away.",
+    "cameraReady": false
+  },
+  {
+    "id": "safety-stop",
+    "name": "Safety stop",
+    "imageName": "signal_safety_stop",
+    "category": "air",
+    "howTo": "Hold one flat hand over three raised fingers on the other hand.",
+    "whenToUse": "Before surfacing, stay at about 5 m (15 ft) for 3 minutes.",
+    "cameraReady": false
+  },
+  {
+    "id": "turtle",
+    "name": "Turtle",
+    "imageName": "signal_turtle",
+    "category": "marineLife",
+    "howTo": "Place one hand on top of the other and rotate your thumbs like flippers.",
+    "whenToUse": "Point out a turtle, then point to where it is.",
+    "cameraReady": false
+  },
+  {
+    "id": "shark",
+    "name": "Shark",
+    "imageName": "signal_shark",
+    "category": "marineLife",
+    "howTo": "Hold a flat hand upright with the thumb side against your forehead, like a fin.",
+    "whenToUse": "Point out a shark, such as a nurse shark resting under a ledge.",
+    "cameraReady": false
+  },
+  {
+    "id": "octopus",
+    "name": "Octopus",
+    "imageName": "signal_octopus",
+    "category": "marineLife",
+    "howTo": "Hold one wrist with your other hand and wiggle the downturned fingers like tentacles.",
+    "whenToUse": "Point out an octopus. Look closely, because they blend into the reef.",
+    "cameraReady": false
+  },
+  {
+    "id": "moray-eel",
+    "name": "Moray eel",
+    "imageName": "signal_moray_eel",
+    "category": "marineLife",
+    "howTo": "Bend your hand at the wrist like a snake's head, then open and close your fingers and thumb like a mouth.",
+    "whenToUse": "Point out a moray tucked into a crevice in the reef.",
+    "cameraReady": false
+  },
+  {
+    "id": "lionfish",
+    "name": "Lionfish",
+    "imageName": "signal_lionfish",
+    "category": "marineLife",
+    "howTo": "Cross your hands in an X with your fingers spread, and wiggle them.",
+    "whenToUse": "Point out a lionfish. Keep your distance, because its spines are venomous.",
+    "cameraReady": false
+  }
+]
